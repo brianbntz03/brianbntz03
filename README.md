@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/brianbntz03/brianbntz03/blob/main/portada%20para%20github.png?raw=true" alt="Brian Benítez - Desarrollador Fullstack" width="100%" />
+  <img src="https://github.com/brianbntz03/brianbntz03/blob/main/portada%20para%20github.jpeg?raw=true" alt="Brian Benítez - Desarrollador Fullstack" width="100%" />
 </p>
 
 # 👋 ¡Hola! Soy Brian Benítez
